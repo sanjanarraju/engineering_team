@@ -34,6 +34,11 @@ To kickstart your crew of AI agents and begin task execution, run this from the 
 uv add gradio
 $ crewai run
 ```
+After this finishes running, a folder called 'output' will be created. Navigate to 'output' and run:
+```bash
+cd output
+uv run app.py
+```
 
 This command initializes the engineering_team Crew, assembling the agents and assigning them tasks as defined in your configuration.
 
