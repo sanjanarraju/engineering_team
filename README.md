@@ -1,6 +1,6 @@
 # EngineeringTeam Crew
 
-Welcome to the EngineeringTeam Crew project. Our goal is to enable agents to collaborate effectively on complex tasks, maximizing their collective intelligence and capabilities.
+The EngineeringTeam Crew project enables agents to collaborate effectively on complex tasks, maximizing their collective intelligence and capabilities.
 
 ## Installation
 
